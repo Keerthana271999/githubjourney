@@ -1,1 +1,2 @@
 GitHub - act as a central online server where teams entire project lives making it easy for everyone to see, edit and share updates on one single place.
+There are other platforms like GitLab, Bitbucket
